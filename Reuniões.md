@@ -39,6 +39,6 @@
 <h2 align="left">Próxima reunião</h2>
 <p>Data: 21-04-2021 21:00 hrs</p>
 <p>Tópicos:</p>
-<p> - Apresentação das tarefas (Resultado da análise das user stories)</p>
+<p> - Quebrar os backlog item em tasks. (Resultado da análise das user stories)</p>
 <p> - Conversar sobre a possível inclusão do Victor Emídio para revisão de código.</p>
 </details>
