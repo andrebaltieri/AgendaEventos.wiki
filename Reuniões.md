@@ -2,12 +2,12 @@
 <summary><b>:clipboard: 12-04-2021 21:00 hrs</b></summary>
 Agenda
 
-    **Categorias**
+    <b>Categorias</b>
 
     1.CRUD (id, nome)
     2.Init (popular a base)
 
-    Cadastrar/Alterar eventos
+    <b>Cadastrar/Alterar eventos</b>
 
     1.CRUD (PROPRIEDADES - id, inicio, data limite (inscrição), termino, titulo, descrição, link, banner do evento, ativar/desativar, organizador, frequência, duração) ~> [MELHORIA] Dois fatores - cancelamento do evento
 
