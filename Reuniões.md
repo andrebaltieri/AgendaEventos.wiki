@@ -1,6 +1,49 @@
 <details>
-<summary><b>:clipboard: 19-04-2021 21:00 hrs</b></summary>teste jenifer
+<summary><b>:clipboard: 12-04-2021 21:00 hrs</b></summary>
+Agenda
+
+    **Categorias**
+
+    1.CRUD (id, nome)
+    2.Init (popular a base)
+
+    Cadastrar/Alterar eventos
+
+    1.CRUD (PROPRIEDADES - id, inicio, data limite (inscrição), termino, titulo, descrição, link, banner do evento, ativar/desativar, organizador, frequência, duração) ~> [MELHORIA] Dois fatores - cancelamento do evento
+
+    Organizadores
+
+    CRUD (id, nome)
+
+    Pesquisar evento
+
+    Criar filtros de pesquisa (categoria, data, local, palestrante, organizador)
+
+    Cancelar o evento
+
+    Enviar uma notificação - E-mail
+
+    Participante
+
+    CRUD (id, nome, e-mail, evento)
+
+    Quem vai comparecer? (RSVP)
+        Quem quer participar?
+            Comprovante de inscrição
+        Quem participou?
+            Boolean durante o evento - Participou ou não
+
+    Emissão de certificado
+
+    Opcional
+    Nome, nome evento, data evento, carga horária, criador evento, assinatura digital
+
+    README
+
+    Descrição genérica do projeto
+
 </details>
+
 
 <details>
 <summary><b>:clipboard: 19-04-2021 21:00 hrs</b></summary>
