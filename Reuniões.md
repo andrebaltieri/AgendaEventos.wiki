@@ -1,11 +1,11 @@
 <details>
 <summary><b>:clipboard: 12-04-2021 21:00 hrs</b></summary>
-Agenda
+<h1Agenda</h1>
 
-    <b>Categorias</b>
+    <h2>Categorias</h2>
 
-    1.CRUD (id, nome)
-    2.Init (popular a base)
+    <p>1.CRUD (id, nome)</p>
+    <p>2.Init (popular a base)</p>
 
     <b>Cadastrar/Alterar eventos</b>
 
