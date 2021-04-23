@@ -1,48 +1,30 @@
 <details>
 <summary><b>:clipboard: 12-04-2021 21:00 hrs</b></summary>
 <h1Agenda</h1>
-
-    <h2>Categorias</h2>
-
-    <p>1.CRUD (id, nome)</p>
-    <p>2.Init (popular a base)</p>
-
-    <b>Cadastrar/Alterar eventos</b>
-
-    1.CRUD (PROPRIEDADES - id, inicio, data limite (inscrição), termino, titulo, descrição, link, banner do evento, ativar/desativar, organizador, frequência, duração) ~> [MELHORIA] Dois fatores - cancelamento do evento
-
-    Organizadores
-
-    CRUD (id, nome)
-
-    Pesquisar evento
-
-    Criar filtros de pesquisa (categoria, data, local, palestrante, organizador)
-
-    Cancelar o evento
-
-    Enviar uma notificação - E-mail
-
-    Participante
-
-    CRUD (id, nome, e-mail, evento)
-
-    Quem vai comparecer? (RSVP)
-        Quem quer participar?
-            Comprovante de inscrição
-        Quem participou?
-            Boolean durante o evento - Participou ou não
-
-    Emissão de certificado
-
-    Opcional
-    Nome, nome evento, data evento, carga horária, criador evento, assinatura digital
-
-    README
-
-    Descrição genérica do projeto
-
+<h3>Categorias</h3>
+<p>1.CRUD (id, nome)</p>
+<p>2.Init (popular a base)</p>
+<h3>Cadastrar/Alterar eventos</h3>
+<p>1.CRUD (PROPRIEDADES - id, inicio, data limite (inscrição), termino, titulo, descrição, link, banner do evento, ativar/desativar, organizador, frequência, duração) ~> [MELHORIA] Dois fatores - cancelamento do evento</p>
+<h3>Organizadores</p>
+<p>1.CRUD (id, nome)</p>
+<h3>Pesquisar evento</h3>
+<p>1.Criar filtros de pesquisa (categoria, data, local, palestrante, organizador)</p>
+<h3>Cancelar o evento</h3>
+<p>1.Enviar uma notificação - E-mail</p>
+<h3>Participante</h3>
+<p>1.CRUD (id, nome, e-mail, evento)</p>
+<h3>Quem vai comparecer? (RSVP)</h3>
+<p>Quem quer participar? --> Comprovante de inscrição</p>
+<p>Quem participou? --> Boolean durante o evento - Participou ou não</p>
+<h3>Emissão de certificado</h3>
+<p>1.Opcional</p>
+<p>2.Nome, nome evento, data evento, carga horária, criador evento, assinatura digital</p>
+<h3>README</h3>
+<p>Descrição genérica do projeto</p>
 </details>
+
+
 
 
 <details>
