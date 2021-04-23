@@ -7,24 +7,27 @@
 Como Organizador responsavel pela agenda de eventos online, eu preciso de um servico que me permita fazer a gestao desses eventos, de forma que eu possa oferecer de forma facil e rapida uma lista completa de eventos planejados para a comunidade, aumentando o engajamento com meu publico-alvo.
 
 ## User Stories pro Epic 1:
-**`E1US1`**: Como Organizador, eu quero ver a lista completa de eventos que eu cadastrei pra facilitar meu trabalho de gestao (ver os eventos ja realizados, eventos que ainda vao ocorrer, eventos que foram cancelados, eventos que foram cadastrados mas eu configurei como "inativo" por algum motivo, etc).
+**`E1US1`**: Como Organizador, eu quero ver a lista completa de eventos que eu cadastrei pra facilitar meu trabalho de gestao.
 
 **`E1US2`**: Como Organizador, eu quero ter a opcao de utilizar pesquisa por filtros na minha lista de eventos (id, categoria, data, local, palestrante, organizador).
 
 **`E1US3`**: Como Organizador, eu gostaria de visualizar dados de um evento especifico pra facilitar a identificacao e ter certeza de que eu cadastrei o evento com os dados corretos.
 
-**`E1US4`**: Como Organizador, caso eu precise cancelar um evento, eu gostaria que o servico enviasse uma notificacao de cancelamento automaticamente aos Participantes ja cadastrados, pra garantir que eles estejam cientes do cancelamento.
+**`E1US4`**: Como Organizador, eu quero ter a opcao de excluir um evento que por algum motivo nao podera mais ser realizado. Necessario debater as possiveis diferencas entre "cancelar um evento" e "excluir um evento".
 
-**`E1US5`**: Como Organizador, eu gostaria de visualizar a lista de participantes inscritos em determinado evento pra ter controle sobre o numeros de usuarios que participarao.
+**`E1US5`**: Como Organizador, eu gostaria de visualizar a lista de participantes inscritos em determinado evento pra ter controle sobre o numero de usuarios que participarao.
 
 **`E1US6`**: Como Organizador, eu quero ter a opcao de saber dentro de uma lista de participantes inscritos em um evento quem realmente assistiu a transmissao ao vivo. Dessa forma eu consigo refinar a estrategia de comunicacao que sera feita com esses participantes apos a conclusao do evento.
 
 **`E1US7`**: Como Organizador, em casos de eventos que oferecam certificado de participacao, eu gostaria de ter a opcao de gerar e enviar automaticamente o certificado aos participantes que assistiram a transmissao ao vivo.
-		(sugestao de melhoria futura) E1US8: Como Organizador, eu gostaria que o servico exigisse a confirmacao de  cancelamento ("dois fatores") toda vez que eu pedir pra cancelar um evento, pra garantir que eu nao exclua acidentalmente um evento importante.
+
+**`(sugestao de melhoria futura) E1US8`**: Como Organizador, eu gostaria que o servico exigisse a confirmacao de  cancelamento ("dois fatores") toda vez que eu pedir pra cancelar um evento, pra garantir que eu nao exclua acidentalmente um evento importante.
 
 **`E1US9`**: Como Organizador, eu gostaria de cadastrar eventos e receber na confirmacao de cadastro um id pra controle interno, para ficar facil identificar esse evento online posteriormente.
 
 **`E1US10`**: Como Organizador, eu preciso ter a opcao de alterar os eventos online cadastrados, porque eu certamente vou cadastrar eventos com dados incorretos em algum momento e nao posso depender dos Admins pra fazer esse tipo simples de modificacao.
+
+**`(sugestao de melhoria futura) E1US11`**: Como Organizador, caso eu precise excluir um evento gostaria que o servico verificasse se ja existem participantes com presenca confirmada no mesmo. Em caso positivo, gostaria que o servico enviasse um e-mail a esses participantes avisando sobre o cancelamento do evento, pra garantir que eles estejam cientes.
 	
 
 ## **Epic 2**: Como Participante, eu gostaria de ter acesso de forma facil e rapida a agenda de eventos online pra me inscrever em eventos que vao manter meu conhecimento atualizado e aumentar meu networking.
@@ -46,9 +49,9 @@ Como Organizador responsavel pela agenda de eventos online, eu preciso de um ser
 
 **User Stories pro Epic 3:**
 
-**`E3US1`**: CRUD para a lista de categorias de evento.
+**`E3US1`**: Como Administrador, eu quero ter a opcao de criar uma nova categoria de evento sempre que algum Organizador considerar necessario.
 
-**`E3US2`**: CRUD para a lista de organizadores.
+**`E3US2`**: Como Administrador, eu preciso ter a opcao de criar um novo Organizador sempre que necessario, para dessa forma ser capaz de configurar o acesso dos usuarios responsaveis pela gestao de eventos na Agenda. Necessario definir QUAIS dados um Organizador possuira na base de dados. Chegaremos ao nivel de dados de acesso (usuario/senha)?
 
 **`E3US3`**: CRUD para a lista de participantes.
 
@@ -59,3 +62,22 @@ Como Organizador responsavel pela agenda de eventos online, eu preciso de um ser
 **`(sugestao de melhoria futura) E3US6`**: CRUD para a lista de eventos que foram/serao apresentados por determinado palestrante (assumindo no momento o relacionamento de 1 palestrante X n eventos).
 
 **`(sugestao de melhoria futura) E3US7`**: CRUD para a lista de eventos que foram criados por determinado organizador.
+
+**`E3US8`**: Como Administrador, eu gostaria de visualizar uma lista com as categorias de eventos, pra me certificar das opcoes de categoria que o Organizador vai ter na hora de cadastrar um novo evento na Agenda.
+
+**`E3US9`**: Como Administrador, eu gostaria de excluir categorias que por algum motivo nao serao mais utilizadas na gestao de eventos. Lembrando que vai dar tela azul do Windows se a API permitir que o Administrador exclua uma categoria que ja esta associada a pelo menos um dos eventos cadastrados. ;)
+
+**`E3US10`**: Como Administrador, eu quero alterar o titulo de uma categoria de evento que possa ter sido escrita de forma errada. Tenho consciencia de que alteracoes feitas nesse titulo vao impactar em todos os eventos ja cadastrados que por ventura estejam associados a essa categoria.
+
+**`E3US11`**: Como Administrador, eu gostaria de ver a lista de Organizadores atualmente disponiveis na base de dados para ter um controle sobre quem esta atualmente gerindo eventos na Agenda.
+
+**`E3US12`**: Como Administrador, eu preciso ter uma opcao para excluir um Organizador que por algum motivo nao tem mais o direito de gerir eventos. Por "excluir", entendo que a API precisa impedir que o Organizador continue tendo acesso ao servico, MAS mantenha no banco de dados os dados do Organizador, assim como os eventos dos quais ele por ventura era responsavel. Nao posso perder esses dados historicos.
+
+**`E3US13`**: Como Administrador, eu preciso ter a opcao de alterar os dados de um Organizador especifico sempre que for necessario. 
+
+**`E3US14`**: [refinamento da user story E3US2]
+
+**`E3US15`**: [refinamento da user story E3US2] 
+
+**`E3US16`**: [refinamento da user story E3US2]
+
