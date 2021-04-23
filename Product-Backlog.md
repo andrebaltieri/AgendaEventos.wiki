@@ -75,9 +75,9 @@ Como Organizador responsavel pela agenda de eventos online, eu preciso de um ser
 
 **`E3US13`**: Como Administrador, eu preciso ter a opcao de alterar os dados de um Organizador especifico sempre que for necessario. 
 
-**`E3US14`**: [refinamento da user story E3US2]
+**`E3US14`**: [refinamento da user story E3US3]
 
-**`E3US15`**: [refinamento da user story E3US2] 
+**`E3US15`**: [refinamento da user story E3US3] 
 
-**`E3US16`**: [refinamento da user story E3US2]
+**`E3US16`**: [refinamento da user story E3US3]
 
