@@ -75,9 +75,16 @@ Como Organizador responsavel pela agenda de eventos online, eu preciso de um ser
 
 **`E3US13`**: Como Administrador, eu preciso ter a opcao de alterar os dados de um Organizador especifico sempre que for necessario. 
 
-**`E3US14`**: [refinamento da user story E3US3]
+**`E3US14`**: Como administrador eu espero poder usar filtros personalizados e mais especifícos sobre palestrantes/participantes de eventos, como por exemplo: desativados, registros ativos, participação eventos abertos, área de atuação e avaliação.
 
-**`E3US15`**: [refinamento da user story E3US3] 
 
-**`E3US16`**: [refinamento da user story E3US3]
+**`E3US15`**: Como administrador eu quero poder poder ter uma visão completa do histórico de um determinado palestrante.
+
+**`E3US16`**: Como administrador eu quero ter a liberdade de crusar informações entre palestrantes como por exemplo: Participantes que abordam os mesmos tópicos em suas participações, mas me limitando a 2 participantes no máximo.
+
+**`E3US17`**: Como administrador eu quero ter acesso a informações importantes (mas não confidenciais) de um determinado palestrante/participante e poder modificalas em casos especificamente necessários.
+
+**`E3US18`**: Como administrador eu quero supervisionar o acesso direto a base de dados, isto inclui meus próprios acessos. De forma simples e eficiente, sem muita informação como retorno.
+
+**`E3US19`**: Como administrador eu quero ter acesso a informação não mais disponíveis no sistema também. Sendo assim, as informações mais relevantes como eventos, histórico de eventos de determinado organizador, informações de um organizar e palestrante não podem ser excluídas e sim desabilitadas para o restante dos usuários que não forem administradores.
 
