@@ -84,14 +84,13 @@ Como Organizador responsavel pela agenda de eventos online, eu preciso de um ser
 **`(sugestao de melhoria futura) E3US17`**: Como administrador eu quero supervisionar o acesso direto a base de dados, isto inclui meus próprios acessos. De forma simples e eficiente, sem muita informação como retorno.
 
 
-Mais ideias:
-User stories criadas pelo Brewerton:
-Como administrador eu espero poder usar filtros personalizados e mais especifícos sobre palestrantes/participantes de eventos, como por exemplo: desativados, registros ativos, participação eventos abertos, área de atuação e avaliação. BUSCA DE PALESTRANTES E PARTICIPANTES POR FILTROS DIVERSOS. REMOVER E TRANSFERIR ESSA DEMANDA PARA AS USER STORIES E3US3 E E3US5.
+## **Mais ideias:**
+Como administrador eu espero poder usar filtros personalizados e mais especifícos sobre palestrantes/participantes de eventos, como por exemplo: desativados, registros ativos, participação eventos abertos, área de atuação e avaliação. BUSCA DE PALESTRANTES E PARTICIPANTES POR FILTROS DIVERSOS. 
 
-Como administrador eu quero poder poder ter uma visão completa do histórico de eventos apresentados por um determinado palestrante. REMOVER E TRANSFERIR ESSA DEMANDA PARA A USER STORY E3US5 NO FUTURO, PORQUE ESTAMOS DECIDINDO SE TEREMOS CADASTRO DE PALESTRANTES.
+Como administrador eu quero poder poder ter uma visão completa do histórico de eventos apresentados por um determinado palestrante. ESTAMOS DECIDINDO SE TEREMOS CADASTRO DE PALESTRANTES.
 
-Como administrador eu quero ter a liberdade de crusar informações entre palestrantes como por exemplo: Palestrantes que abordam os mesmos tópicos em suas participações, mas me limitando a 2 palestrantes no máximo. REMOVER E TRANSFERIR ESSA DEMANDA PARA A USER STORY E3US5 NO FUTURO, PORQUE ESTAMOS DECIDINDO SE TEREMOS CADASTRO DE PALESTRANTES.
+Como administrador eu quero ter a liberdade de crusar informações entre palestrantes como por exemplo: Palestrantes que abordam os mesmos tópicos em suas participações, mas me limitando a 2 palestrantes no máximo. ESTAMOS DECIDINDO SE TEREMOS CADASTRO DE PALESTRANTES.
 
-Como administrador eu quero ter acesso a informações importantes (mas não confidenciais) de um determinado palestrante/participante e poder modificalas em casos especificamente necessários. MODIFICACAO DE CADASTRO DE PARTICIPANTES E PALESTRANTES. REMOVER POR DOIS MOTIVOS: SOBRE PARTICIPANTES, NAO ACHO QUE SERIA PRUDENTE ALTERAR OS DADOS CADASTRAIS DE UM USUARIO. SOBRE PARTICIPANTES, AINDA ESTAMOS DECIDINDO SE TEREMOS CADASTRO DE PARTICIPANTES.
+Como administrador eu quero ter acesso a informações importantes (mas não confidenciais) de um determinado palestrante/participante e poder modificalas em casos especificamente necessários. MODIFICACAO DE CADASTRO DE PARTICIPANTES E PALESTRANTES. 
 
-Como administrador eu quero ter acesso a informação não mais disponíveis no sistema também. Sendo assim, as informações mais relevantes como eventos, histórico de eventos de determinado organizador, informações de um organizar e palestrante não podem ser excluídas e sim desabilitadas para o restante dos usuários que não forem administradores. EXCLUSAO NAO PODE SIGNIFICAR REMOCAO DE REGISTROS, E SIM DESATIVACAO. REMOVER PORQUE ISSO NAO E UMA FEATURE, MAS UM REQUISITO FUNCIONAL QUE PODE SER DESCRITO EM CADA UMA DAS USER STORIES QUE TRATAM DE EXCLUSAO/CANCELAMENTO.
+Como administrador eu quero ter acesso a informação não mais disponíveis no sistema também. Sendo assim, as informações mais relevantes como eventos, histórico de eventos de determinado organizador, informações de um organizar e palestrante não podem ser excluídas e sim desabilitadas para o restante dos usuários que não forem administradores. ACESSO A DADOS HISTORICOS.
