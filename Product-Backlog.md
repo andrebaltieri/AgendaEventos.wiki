@@ -9,11 +9,11 @@ Como Organizador responsavel pela agenda de eventos online, eu preciso de um ser
 ## User Stories pro Epic 1:
 **`E1US1`**: Como Organizador, eu quero ver a lista completa de eventos que eu cadastrei pra facilitar meu trabalho de gestao.
 
-**`E1US2`**: Como Organizador, eu quero ter a opcao de utilizar pesquisa por filtros na minha lista de eventos (id, categoria, data, local, palestrante, organizador).
+**`E1US2`**: Como Organizador, eu quero ter a opcao de utilizar pesquisa por filtros na minha lista de eventos (por exemplo: id, categoria, data, local, palestrante, organizador).
 
 **`E1US3`**: Como Organizador, eu gostaria de visualizar dados de um evento especifico pra facilitar a identificacao e ter certeza de que eu cadastrei o evento com os dados corretos.
 
-**`E1US4`**: Como Organizador, eu quero ter a opcao de excluir um evento que por algum motivo nao podera mais ser realizado. Necessario debater as possiveis diferencas entre "cancelar um evento" e "excluir um evento".
+**`E1US4`**: Como Organizador, eu quero ter a opcao de cancelar um evento que por algum motivo nao podera mais ser realizado. 
 
 **`E1US5`**: Como Organizador, eu gostaria de visualizar a lista de participantes inscritos em determinado evento pra ter controle sobre o numero de usuarios que participarao.
 
@@ -27,7 +27,7 @@ Como Organizador responsavel pela agenda de eventos online, eu preciso de um ser
 
 **`E1US10`**: Como Organizador, eu preciso ter a opcao de alterar os eventos online cadastrados, porque eu certamente vou cadastrar eventos com dados incorretos em algum momento e nao posso depender dos Admins pra fazer esse tipo simples de modificacao.
 
-**`(sugestao de melhoria futura) E1US11`**: Como Organizador, caso eu precise excluir um evento gostaria que o servico verificasse se ja existem participantes com presenca confirmada no mesmo. Em caso positivo, gostaria que o servico enviasse um e-mail a esses participantes avisando sobre o cancelamento do evento, pra garantir que eles estejam cientes.
+**`(sugestao de melhoria futura) E1US11`**: Como Organizador, caso eu precise cancelar um evento gostaria que o servico verificasse se ja existem participantes com presenca confirmada no mesmo. Em caso positivo, gostaria que o servico enviasse um e-mail a esses participantes avisando sobre o cancelamento do evento, pra garantir que eles estejam cientes.
 	
 
 ## **Epic 2**: Como Participante, eu gostaria de ter acesso de forma facil e rapida a agenda de eventos online pra me inscrever em eventos que vao manter meu conhecimento atualizado e aumentar meu networking.
@@ -51,17 +51,17 @@ Como Organizador responsavel pela agenda de eventos online, eu preciso de um ser
 
 **`E3US1`**: Como Administrador, eu quero ter a opcao de criar uma nova categoria de evento sempre que algum Organizador considerar necessario.
 
-**`E3US2`**: Como Administrador, eu preciso ter a opcao de criar um novo Organizador sempre que necessario, para dessa forma ser capaz de configurar o acesso dos usuarios responsaveis pela gestao de eventos na Agenda. Necessario definir QUAIS dados um Organizador possuira na base de dados. Chegaremos ao nivel de dados de acesso (usuario/senha)?
+**`E3US2`**: Como Administrador, eu preciso ter a opcao de criar um novo Organizador sempre que necessario, para dessa forma ser capaz de configurar o acesso dos usuarios responsaveis pela gestao de eventos na Agenda. Necessario definir QUAIS dados um Organizador possuira na base de dados. 
 
-**`E3US3`**: CRUD para a lista de participantes.
+**`(sugestao de melhoria futura) E3US3`**: Como Administrador, eu preciso gerar uma URL PARA MUDANCA DE SENHA e enviar para os usuarios da Agenda que por ventura tenham esquecido suas credenciais de acesso.
 
-**`(sugestao de melhoria futura) E3US4`**: CRUD para a lista de eventos nos quais determinado participantes esta cadastrado.
+**`(sugestao de melhoria futura) E3US4`**: Como Administrador, eu preciso VER A LISTA DE EVENTOS NOS QUAIS DETERMINADO PARTICIPANTE ESTA CADASTRADO, caso uma gestao da atividade desse Participante se faca necessaria.
 
 **`(sugestao de melhoria futura) E3US5`**: CRUD para a lista de palestrantes.
 
 **`(sugestao de melhoria futura) E3US6`**: CRUD para a lista de eventos que foram/serao apresentados por determinado palestrante (assumindo no momento o relacionamento de 1 palestrante X n eventos).
 
-**`(sugestao de melhoria futura) E3US7`**: CRUD para a lista de eventos que foram criados por determinado organizador.
+**`(sugestao de melhoria futura) E3US7`**: Como Administrador, eu gostaria de VER A LISTA DE EVENTOS QUE FORAM CRIADOS POR DETERMINADO ORGANIZADOR, caso uma gestao da atividade desse Organizador se faca necessaria.
 
 **`E3US8`**: Como Administrador, eu gostaria de visualizar uma lista com as categorias de eventos, pra me certificar das opcoes de categoria que o Organizador vai ter na hora de cadastrar um novo evento na Agenda.
 
@@ -71,20 +71,15 @@ Como Organizador responsavel pela agenda de eventos online, eu preciso de um ser
 
 **`E3US11`**: Como Administrador, eu gostaria de ver a lista de Organizadores atualmente disponiveis na base de dados para ter um controle sobre quem esta atualmente gerindo eventos na Agenda.
 
-**`E3US12`**: Como Administrador, eu preciso ter uma opcao para excluir um Organizador que por algum motivo nao tem mais o direito de gerir eventos. Por "excluir", entendo que a API precisa impedir que o Organizador continue tendo acesso ao servico, MAS mantenha no banco de dados os dados do Organizador, assim como os eventos dos quais ele por ventura era responsavel. Nao posso perder esses dados historicos.
+**`E3US12`**: Como Administrador, eu preciso ter uma opcao para DESATIVAR O ACESSO DE UM ORGANIZADOR A AGENDA, impedindo dessa forma que ele tenha o direito de gerir eventos.
 
-**`E3US13`**: Como Administrador, eu preciso ter a opcao de alterar os dados de um Organizador especifico sempre que for necessario. 
+**`E3US13`**: Como Administrador, eu preciso ser capaz de REMOVER A INSCRICAO DE UM PARTICIPANTE DE UM EVENTO, se por algum motivo o cancelamento for necessario.
 
-**`E3US14`**: Como administrador eu espero poder usar filtros personalizados e mais especifícos sobre palestrantes/participantes de eventos, como por exemplo: desativados, registros ativos, participação eventos abertos, área de atuação e avaliação.
+**`E3US14`**: Como Administrador, gostaria que fosse possivel INSCREVER UM PARTICIPANTE NUM EVENTO, para casos emergenciais em que um cadastro seja necessario.
 
+**`(sugestao de melhoria futura) E3US15`**: Como Administrador, eu preciso ser capaz de VISUALIZAR A LISTA DE PARTICIPANTES CADASTRADOS NA AGENDA, para ter controle sobre os usuarios existentes na base de dados. Definir a lista de filtros a serem utilizados.
 
-**`E3US15`**: Como administrador eu quero poder poder ter uma visão completa do histórico de um determinado palestrante.
+**`(sugestao de melhoria futura) E3US16`**: Como Administrador, eu preciso ser capaz de DESATIVAR O ACESSO DE UM PARTICIPANTE A AGENDA, impedindo dessa forma que ele tenha o direito de se inscrever em qualquer evento disponivel.
 
-**`E3US16`**: Como administrador eu quero ter a liberdade de crusar informações entre palestrantes como por exemplo: Participantes que abordam os mesmos tópicos em suas participações, mas me limitando a 2 participantes no máximo.
-
-**`E3US17`**: Como administrador eu quero ter acesso a informações importantes (mas não confidenciais) de um determinado palestrante/participante e poder modificalas em casos especificamente necessários.
-
-**`E3US18`**: Como administrador eu quero supervisionar o acesso direto a base de dados, isto inclui meus próprios acessos. De forma simples e eficiente, sem muita informação como retorno.
-
-**`E3US19`**: Como administrador eu quero ter acesso a informação não mais disponíveis no sistema também. Sendo assim, as informações mais relevantes como eventos, histórico de eventos de determinado organizador, informações de um organizar e palestrante não podem ser excluídas e sim desabilitadas para o restante dos usuários que não forem administradores.
+**`E3US17`**: Como administrador eu quero supervisionar o acesso direto a base de dados, isto inclui meus próprios acessos. De forma simples e eficiente, sem muita informação como retorno.
 
