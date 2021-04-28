@@ -81,5 +81,5 @@ Como Organizador responsavel pela agenda de eventos online, eu preciso de um ser
 
 **`(sugestao de melhoria futura) E3US16`**: Como Administrador, eu preciso ser capaz de DESATIVAR O ACESSO DE UM PARTICIPANTE A AGENDA, impedindo dessa forma que ele tenha o direito de se inscrever em qualquer evento disponivel.
 
-**`E3US17`**: Como administrador eu quero supervisionar o acesso direto a base de dados, isto inclui meus próprios acessos. De forma simples e eficiente, sem muita informação como retorno.
+**`(sugestao de melhoria futura) E3US17`**: Como administrador eu quero supervisionar o acesso direto a base de dados, isto inclui meus próprios acessos. De forma simples e eficiente, sem muita informação como retorno.
 
