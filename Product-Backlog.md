@@ -9,7 +9,7 @@ Como Organizador responsavel pela agenda de eventos online, eu preciso de um ser
 ## User Stories pro Epic 1:
 **`E1US1`**: Como Organizador, eu quero ver a lista completa de eventos que eu cadastrei pra facilitar meu trabalho de gestao.
 
-**`E1US2`**: Como Organizador, eu quero ter a opcao de utilizar pesquisa por filtros na minha lista de eventos (por exemplo: id, categoria, data, local, palestrante, organizador).
+**`E1US2`**: Como Organizador, eu quero ter a opcao de utilizar pesquisa por filtros na minha lista de eventos (por exemplo: id, categoria, data, local, organizador).
 
 **`E1US3`**: Como Organizador, eu gostaria de visualizar dados de um evento especifico pra facilitar a identificacao e ter certeza de que eu cadastrei o evento com os dados corretos.
 
